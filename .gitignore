@@ -1,0 +1,12 @@
+# Neovim state (DO NOT COMMIT)
+.undo/
+.swap/
+.backup/
+
+# Lazy.nvim / plugin artifacts
+.lazy/
+plugin/
+spell/
+
+# OS junk
+.DS_Store
